@@ -378,7 +378,6 @@ PRODUCT_PACKAGES += \
     qrtr-cfg \
     qrtr-lookup \
     qrtr-ns \
-    qseecomd \
     qti \
     sensors.qti \
     tftp_server \
